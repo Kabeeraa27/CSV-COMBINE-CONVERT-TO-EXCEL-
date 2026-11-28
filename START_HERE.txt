@@ -1,0 +1,121 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║            📊 CSV CONVERTER PRO - START HERE 📊              ║
+║                                                               ║
+║                    OFFLINE • LOCAL • NO INSTALL              ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+⚡ FASTEST WAY TO START
+═════════════════════════════════════════════════════════════════
+
+👉 DOUBLE-CLICK:  launch.vbs
+
+✅ Done! App opens immediately.
+
+
+💭 WHAT IS THIS?
+═════════════════════════════════════════════════════════════════
+
+A desktop application to:
+  🔀 Combine multiple CSV files
+  📈 Convert CSV to Excel
+  📄 Convert CSV to PDF
+
+All processing happens on your computer (100% offline).
+
+
+⚙️ FIRST RUN (One-time only)
+═════════════════════════════════════════════════════════════════
+
+First time you launch:
+  1. App installs required packages (~30 seconds)
+  2. Creates a file: packages_installed.txt
+  3. Then launches the app
+
+💡 All future launches are INSTANT!
+
+
+📚 NEED MORE HELP?
+═════════════════════════════════════════════════════════════════
+
+Open these files for detailed information:
+
+  📄 QUICK_START.md   → Quick reference guide
+  📘 README.md        → Full documentation
+  🐍 run.bat          → Alternative launcher (shows progress)
+
+
+🔄 ALTERNATIVE LAUNCH METHODS
+═════════════════════════════════════════════════════════════════
+
+If launch.vbs doesn't work:
+
+  1. Double-click:  run.bat
+     (Opens with command prompt, shows details)
+
+  2. Command Prompt:  python app.py
+     (Navigate to folder first)
+
+
+❓ SYSTEM REQUIREMENTS
+═════════════════════════════════════════════════════════════════
+
+✅ Python 3.6+ (usually pre-installed on Windows)
+✅ 50 MB free space
+✅ Internet (first run only, then completely offline)
+
+
+🚀 READY?
+═════════════════════════════════════════════════════════════════
+
+👉 RIGHT NOW: Double-click launch.vbs
+
+Then:
+  1. Click a conversion option (🔀 🔄 📄)
+  2. Select your CSV file(s)
+  3. Choose save location
+  4. Click Convert!
+
+That's it! 🎉
+
+
+📋 FOLDER CONTENTS
+═════════════════════════════════════════════════════════════════
+
+launch.vbs            ← Main launcher (use this!)
+run.bat               ← Alternative launcher
+app.py                ← The application
+requirements.txt      ← Dependencies list
+README.md             ← Full documentation
+QUICK_START.md        ← Quick reference
+START_HERE.txt        ← This file
+
+
+🔒 PRIVACY
+═════════════════════════════════════════════════════════════════
+
+✓ 100% LOCAL processing (no cloud upload)
+✓ NO data collection
+✓ COMPLETELY OFFLINE (after setup)
+✓ Your files stay on your computer
+
+
+💡 PRO TIP
+═════════════════════════════════════════════════════════════════
+
+Create a desktop shortcut:
+  1. Right-click launch.vbs
+  2. "Send to" → "Desktop (create shortcut)"
+  3. Now you can launch from desktop!
+
+
+═════════════════════════════════════════════════════════════════
+
+Ready to convert? Double-click launch.vbs now! ⚡
+
+
+═════════════════════════════════════════════════════════════════
+CSV Converter Pro v1.0 | Offline Desktop Application | 2026
+═════════════════════════════════════════════════════════════════
